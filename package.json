@@ -1,0 +1,25 @@
+{
+  "name": "@soulid/adapter-cursor",
+  "version": "0.1.0",
+  "description": "SOUL ID runtime adapter for Cursor (.cursorrules + MDC rules)",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "files": ["dist", "src", "README.md"],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "scripts": { "build": "tsup src/index.ts --format cjs,esm --dts --clean" },
+  "dependencies": { "@soulid/core": "^0.1.1" },
+  "devDependencies": { "@types/node": "^22.0.0", "tsup": "^8.5.1", "typescript": "^5.9.3" },
+  "keywords": ["soulid", "cursor", "agent", "identity", "adapter"],
+  "author": "soulid.io",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/cerealskill/soulid-adapter-cursor" },
+  "homepage": "https://soulid.io"
+}
